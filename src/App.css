@@ -1,0 +1,152 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+}
+.container .left {
+  background: linear-gradient(
+    90deg,
+    rgba(47, 74, 58, 1) 0%,
+    rgba(26, 112, 26, 1) 60%
+  );
+  width: 50%;
+  height: 100vh;
+
+  font-size: 70px;
+  font-weight: 800;
+  color: white;
+}
+.container .left p {
+  margin-left: 150px;
+  margin-top: 150px;
+}
+.container .right {
+  background-color: white;
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.emai {
+  /* display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin-top: 50px; */
+}
+.pass {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin-top: 30px;
+}
+
+.righ {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 120px;
+}
+.check {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+a {
+  text-decoration: none;
+  color: green;
+  /* font-weight: 600; */
+  font-size: 20px;
+}
+input {
+  height: 35px;
+  border: 1px green solid;
+  margin-top: 10px;
+}
+.sign {
+  height: 50px;
+  background-color: green;
+  width: 90%;
+  margin-top: 15px;
+  color: white;
+}
+.goo {
+  border: 1px green solid;
+  width: 90%;
+  margin-top: 30px;
+  height: 50px;
+  color: rgb(14, 75, 14);
+  margin-bottom: 15px;
+  background-color: white;
+}
+.che {
+  width: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.pp {
+  margin-left: 25%;
+}
+.wrapper {
+  position: relative; 
+  display: inline-flex; 
+  align-items: center;
+    display: flex;
+  flex-direction: column;
+  width: 90%;
+  margin-top: 50px;
+}
+
+.input-icon {
+  position: absolute;
+  left: 10px; 
+  color: #888;
+  pointer-events: none; 
+  top: 20px;
+}
+
+.input-field {
+  padding-left: 35px;
+    width: 100%;
+ 
+}
+
+@media only screen and (max-width: 600px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .container .left {
+    background-color: green;
+    width: 100%;
+    height: 50vh;
+  }
+  .container .right {
+    width: 100%;
+    height: 50vh;
+  }
+  .che {
+    width: 40%;
+    align-items: center;
+  }
+  .pp {
+    margin-left: 12%;
+  }
+  .righ {
+    margin-top: 50px;
+  }
+  .container .left p {
+    margin-left: 100px;
+    margin-top: 100px;
+  }
+}
